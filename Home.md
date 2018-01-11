@@ -1,3 +1,11 @@
 Welcome to the harpoon wiki!
 
-Only page for now: [other tools](other)
+## Security APIs
+
+* [A collective list of public JSON APIs for use in security](https://github.com/deralexxx/security-apis)
+
+## Other tools
+
+* [gOSINT](https://github.com/Nhoya/gOSINT) : have I been pwned, github/bitbucket, pgp
+* [dataSploit](https://github.com/DataSploit/datasploit)
+* [theHarvester](https://github.com/laramies/theHarvester)
