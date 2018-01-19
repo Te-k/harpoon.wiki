@@ -10,3 +10,4 @@ Welcome to the harpoon wiki!
 * [dataSploit](https://github.com/DataSploit/datasploit)
 * [theHarvester](https://github.com/laramies/theHarvester)
 * [Belati](https://github.com/aancw/Belati)
+* [recon-ng](https://bitbucket.org/LaNMaSteR53/recon-ng)
