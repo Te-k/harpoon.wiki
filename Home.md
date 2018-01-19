@@ -3,6 +3,8 @@ Welcome to the harpoon wiki!
 ## Security APIs
 
 * [A collective list of public JSON APIs for use in security](https://github.com/deralexxx/security-apis)
+* [OSINT Team Links](https://github.com/IVMachiavelli/OSINT_Team_Links)
+* [Awesome OSINT](https://github.com/jivoi/awesome-osint)
 
 ## Other tools
 
