@@ -13,3 +13,4 @@ Welcome to the harpoon wiki!
 * [theHarvester](https://github.com/laramies/theHarvester)
 * [Belati](https://github.com/aancw/Belati)
 * [recon-ng](https://bitbucket.org/LaNMaSteR53/recon-ng)
+* [spiderfoot](http://www.spiderfoot.net/)
