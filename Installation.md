@@ -22,7 +22,7 @@ You can then run `sudo geoipupdate` to get the last GeoIP databases (they should
 
 ## Install Harpoon
 
-It is recommended to use [virtualenvs](https://docs.python-guide.org/dev/virtualenvs/), then you can install harpoon with pip : `pip install harpoon`. 
+It is recommended to use [virtualenvs](https://docs.python-guide.org/dev/virtualenvs/) with python3 (Harpoon does not support python2). Then you can install harpoon with pip : `pip install harpoon`. 
 
 Alternately, you can install it directly from the source repository:
 ```
