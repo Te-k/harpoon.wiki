@@ -35,6 +35,6 @@ You may want to install [harpoontools](https://github.com/Te-k/harpoontools) to 
 
 ## Configuring Harpoon
 
-Once installed, you need to download files needed for harpoon to work :  `harpoon config -u`.
+Once installed, you need to download files needed for harpoon to work :  `harpoon update`.
 
-Then configure the API keys you have with `harpoon config`
+Then configure the API keys you have with `harpoon config`. You can check the plugins with a correct configuration with `harpoon config -c`
