@@ -1,5 +1,3 @@
-# How to write plugins
-
 ## Define the library
 
 In the `/lib` subfolder you will find the librairies necessary to make your
