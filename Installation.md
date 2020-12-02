@@ -2,7 +2,7 @@ Here is how to install Harpoon on Ubuntu (it should be quite similar on debian-b
 
 ## Install pre-requiste
 
-`sudo apt-get install libxml2-dev libxslt-dev python-dev geoipupdate`
+`sudo apt-get install libxml2-dev libxslt-dev python3-dev geoipupdate`
 
 You will need to have MaxMind `geoipupdate` correctly configured : create an account on [MaxMind website](https://www.maxmind.com/) and get [an API key](https://www.maxmind.com/en/accounts/current/license-key). Then update the file `/etc/GeoIP.conf`: 
 
