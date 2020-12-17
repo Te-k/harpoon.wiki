@@ -38,3 +38,20 @@ You may want to install [harpoontools](https://github.com/Te-k/harpoontools) to 
 Once installed, you need to download files needed for harpoon to work :  `harpoon update`.
 
 Then configure the API keys you have with `harpoon config`. You can check the plugins with a correct configuration with `harpoon config -c`
+
+## Updating Harpoon
+
+If you installed harpoon from [pypi](https://pypi.org/project/harpoon/), just do `pip install -U harpoon`.
+
+If you installed harpoon from the git repository, go to the repository and use the following commands:
+```
+git pull origin master
+pip install .
+```
+
+## Troubleshooting
+
+In some cases, you may have a missing package because of a bug during harpoon update (like `ModuleNotFoundError: No module named "pygreynoisev1"`), in that case, just install it from pypi with `pip install NAME_OF_THE_MODULE`.
+
+You may also have issues if you are using a version of pip that is too old. You can upgrade `pip` with  `/usr/bin/python3 -m pip install --upgrade pip`
+
